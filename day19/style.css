@@ -1,0 +1,241 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.main-container {
+    height: 200vh;
+    background-color: #f1f1f1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-nav-content {
+    display: flex;
+
+    gap: 20px;
+}
+
+.right-nav-content {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.flipkart-logo {
+    padding: 12px 20px;
+    background-color: #ffe51f;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.travel-logo {
+    padding: 12px 20px;
+    background-color: lightgrey;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.right-nav-content span {
+    color: blue;
+}
+
+.searchbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.searchbar-right-content {
+    width: 20vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.searchbar-div {
+    width: 50vw;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #2ea1ff;
+    background-color: white;
+}
+
+.searchbar-div input {
+    width: 45vw;
+    height: 30px;
+
+    outline: none;
+    border: none;
+    padding: 4px 8px;
+
+    font-size: 15px;
+}
+
+.searchbar-div i {
+    font-size: 20px;
+    opacity: 0.6;
+}
+
+.fa-regular fa-circle-user {
+    font-size: 20px;
+}
+
+.main-navbar {
+    border-radius: 20px;
+    background-color: white;    
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.navbar-items {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.footer {
+    background-color: #172337;
+    color: white;
+    margin-top: 40px;
+    padding: 30px 20px 10px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-section h4 {
+    color: #878787;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-section p:hover {
+    text-decoration: underline;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #454d5e;
+    margin: 20px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    color: #cccccc;
+}
+.banner-container{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+
+
+    
+}
+
+
+.cart{
+   
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+    border: 2px solid #e4f0a5;
+    width: 300px;
+  
+}
+
+.cart img{
+   width:100%;
+   border-radius: 20px;
+}
+
+.product-section{
+   
+   
+   display: flex;
+   justify-content: center;
+    align-items: center;
+   
+}
+
+.product-row {
+    display: flex;
+    gap: 16px;
+  margin:10px;
+   justify-content: center;
+   align-items: center;
+  margin-top: 76px;
+   
+  weidth:100%;
+
+}
+
+
+.product-card {
+    background-color: var(--surface);
+    border-radius: 12px;
+    padding: 16px;
+    width: 300px;
+    height:300px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    overflow: hidden;
+}
+
+.product-card img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 28px;
+    padding: 8px;
+   
+}
+
